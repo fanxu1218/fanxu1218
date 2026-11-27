@@ -21,18 +21,15 @@
 
 <a href="https://fanxu1218.github.io/appShow/">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/appshow-mobile.svg">
-    <img src="assets/appshow.svg" width="100%" alt="AppShow — 把热爱，做成应用。点击探索我的独立应用作品集。">
+    <source media="(max-width: 600px)" srcset="assets/appshow-collection-mobile.svg">
+    <img src="assets/appshow-collection.svg" width="100%" alt="AppShow 应用作品集：漫架（Windows / Android 已上线）与 HappyVPN（纯鸿蒙封测中）">
   </picture>
 </a>
 
-**想法不只停在脑海里，也可以成为每天打开的应用。**
+- **[漫架（SeeComics）](https://fanxu1218.github.io/appShow/apps/manjia/)** · 在自己的书架上离线阅读漫画、小说和 PDF。Windows 与 Android 版已上线。
+- **[HappyVPN](https://fanxu1218.github.io/appShow/apps/happyvpn/)** · 为纯鸿蒙开发的网络代理客户端，目前可[申请封测](https://fanxu1218.github.io/appShow/apps/happyvpn/#beta)。
 
-AppShow 是我的独立应用橱窗，记录产品想法、真实界面与发布进展。当前主打 **漫架（SeeComics）**：为漫画、PDF 和小说准备的一座本地书架，让故事有处安放，让阅读更专注。
-
-`独立应用` `产品设计` `本地优先` `持续创造`
-
-**[打开作品集 ↗](https://fanxu1218.github.io/appShow/)** &nbsp; / &nbsp; [认识漫架](https://fanxu1218.github.io/appShow/apps/manjia/) &nbsp; / &nbsp; [展示站源码](https://github.com/fanxu1218/appShow)
+**[打开作品集 ↗](https://fanxu1218.github.io/appShow/)**
 
 <details>
   <summary>展开漫架 Windows 真实界面</summary>
@@ -40,7 +37,7 @@ AppShow 是我的独立应用橱窗，记录产品想法、真实界面与发布
   <a href="https://fanxu1218.github.io/appShow/apps/manjia/">
     <img src="assets/manjia-windows.png" width="100%" alt="漫架 Windows 本地书架真实界面，展示漫画、PDF 与小说收藏。">
   </a>
-  <p><sub>截图来自 AppShow。Windows 版已上线，各平台发布进展见作品介绍页。</sub></p>
+  <p><sub>漫架 Windows 版的本地书架。</sub></p>
 </details>
 
 ## 更多创造，从不同的问题出发
