@@ -22,22 +22,32 @@
 <a href="https://fanxu1218.github.io/appShow/">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/appshow-collection-mobile.svg">
-    <img src="assets/appshow-collection.svg" width="100%" alt="AppShow 应用作品集：漫架（Windows / Android 已上线）与 HappyVPN（纯鸿蒙封测中）">
+    <img src="assets/appshow-collection.svg" width="100%" alt="AppShow 应用作品集：漫架阅读支持 Windows、Android、鸿蒙和 iOS，HappyVPN 提供应用市场版与鸿蒙 PC 侧载版">
   </picture>
 </a>
 
-- **[漫架（SeeComics）](https://fanxu1218.github.io/appShow/apps/manjia/)** · 在自己的书架上离线阅读漫画、小说和 PDF。Windows 与 Android 版已上线。
-- **[HappyVPN](https://fanxu1218.github.io/appShow/apps/happyvpn/)** · 为纯鸿蒙开发的网络代理客户端，目前可[申请封测](https://fanxu1218.github.io/appShow/apps/happyvpn/#beta)。
+### [漫架阅读（SeeComics）](https://fanxu1218.github.io/appShow/apps/manjia/)
+
+离线阅读自己的漫画、小说和 PDF。Windows、Android 和鸿蒙版已上线，iPhone、iPad 和 Apple TV 版已在海外 App Store 上架。
+
+[鸿蒙版下载](https://fanxu1218.github.io/appShow/apps/manjia/#harmonyos) · [iOS 版下载](https://fanxu1218.github.io/appShow/apps/manjia/#ios) · [其他平台](https://fanxu1218.github.io/appShow/apps/manjia/#download)
+
+### [HappyVPN](https://fanxu1218.github.io/appShow/apps/happyvpn/)
+
+原生鸿蒙网络代理客户端，可管理自备订阅、节点和分流规则。
+
+- [华为应用市场正式版](https://fanxu1218.github.io/appShow/apps/happyvpn/#download)在中国大陆以外地区提供免费下载。
+- [鸿蒙 PC 侧载版与安装说明](https://github.com/fanxu1218/HappVpnOpen/releases/latest)适用于支持 Developer ID 本地安装的鸿蒙电脑。
 
 **[打开作品集 ↗](https://fanxu1218.github.io/appShow/)**
 
 <details>
-  <summary>展开漫架 Windows 真实界面</summary>
+  <summary>展开漫架阅读 Windows 真实界面</summary>
   <br>
   <a href="https://fanxu1218.github.io/appShow/apps/manjia/">
-    <img src="assets/manjia-windows.png" width="100%" alt="漫架 Windows 本地书架真实界面，展示漫画、PDF 与小说收藏。">
+    <img src="assets/manjia-windows.png" width="100%" alt="漫架阅读 Windows 本地书架真实界面，展示漫画、PDF 与小说收藏。">
   </a>
-  <p><sub>漫架 Windows 版的本地书架。</sub></p>
+  <p><sub>漫架阅读 Windows 版的本地书架。</sub></p>
 </details>
 
 ## 更多创造，从不同的问题出发
